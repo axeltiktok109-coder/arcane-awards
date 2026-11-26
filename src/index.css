@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@layer base {
+  html, body, #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #060810;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-display {
+    font-family: 'Cinzel', Georgia, serif;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom arcane scrollbars for modal panels (never over WebGL as backdrop-blur) */
+.arcane-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.arcane-scroll::-webkit-scrollbar-track {
+  background: rgba(12, 16, 30, 0.75);
+}
+.arcane-scroll::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.45);
+  border-radius: 3px;
+}
+.arcane-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.8);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Arcane Wars: Legends of Magic",
+  "description": "3D Open-World Action Fantasy RPG with 47 Magic Schools, Spell Fusion, Custom 3D Heroes, Boss Raids, Academy Life, Housing, and Real-Time Online Multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

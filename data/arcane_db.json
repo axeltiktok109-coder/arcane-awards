@@ -1,0 +1,117 @@
+{
+  "accounts": {},
+  "sharedGrimoire": [
+    {
+      "shareId": "shr_fc3c9f7d95",
+      "author": "Hechicero",
+      "sharedAt": 1795715140158,
+      "likes": 1,
+      "blueprint": {
+        "id": "abs_1795715131120_713d",
+        "name": "Dragón Abisal de Fuego Negro",
+        "prompt": "Quiero crear un dragón gigantesco de fuego negro que pueda volar, perseguir enemigos, lanzar rayos y explotar cuando desaparezca",
+        "schoolId": "piromancia_abisal",
+        "elements": [
+          "fuego",
+          "oscuridad",
+          "rayo"
+        ],
+        "category": "invocacion",
+        "visualForm": "dragon_entity",
+        "secondaryForms": [
+          "elemental_storm"
+        ],
+        "materialFinish": "shadow",
+        "animationStyle": "soar",
+        "soundProfile": "fuego",
+        "primaryColor": "#0d0a12",
+        "secondaryColor": "#3b0764",
+        "accentColor": "#a855f7",
+        "size": 4.5,
+        "range": 40,
+        "duration": 14,
+        "speed": 18,
+        "intensity": 0.9,
+        "particleDensity": 85,
+        "damage": 98,
+        "healAmount": 0,
+        "manaCost": 52,
+        "cooldown": 4.5,
+        "statusEffects": [],
+        "targetMode": "enemigos",
+        "rarity": "mitico",
+        "powerLevel": 86,
+        "evolutionLevel": 1,
+        "xp": 0,
+        "isFavorite": false,
+        "isForbidden": false,
+        "isCombined": false,
+        "combinedFromNames": [],
+        "description": "Invoca un dragón gigantesco forjado en fuego negro que vuela persiguiendo a los enemigos, lanza descargas de rayos en cadena y explota con violencia al desaparecer. [Refinado: Hazlo más grande y añade rebotes eléctricos]",
+        "limitationsNote": "Se utiliza la forma procedural compuesta dragon_entity con partículas de plasma oscuro y efectos de rayos encadenados en Three.js en lugar de una malla única esculpida o animaciones cinematográficas personalizadas. Geometría 3D generada pro Geometría 3D generada proceduralmente con piezas compuestas, materiales PBR y partículas dinámicas en tiempo real.",
+        "behaviors": {
+          "homing": true,
+          "bounce": false,
+          "splitOnHit": false,
+          "splitCount": 0,
+          "orbitRings": false,
+          "absorbProjectiles": false,
+          "growOnHit": false,
+          "delayedExplosion": true,
+          "secondaryExplosion": true,
+          "timeFreeze": false,
+          "gravityPull": false,
+          "spatialRift": false,
+          "transformOnEnd": "none",
+          "chainLightning": true,
+          "multiCastCount": 1,
+          "summonCount": 1,
+          "summonKind": "dragon",
+          "flightSpeedMultiplier": 1.5
+        },
+        "realityEffect": {
+          "kind": "none",
+          "persistent": false,
+          "radius": 16,
+          "duration": 14,
+          "gravityScale": 1,
+          "skyColor": "#0d0a12"
+        },
+        "forgedArtifact": {
+          "kind": "none",
+          "attackBonus": 0,
+          "defenseBonus": 0,
+          "speedBonus": 0,
+          "equippable": false
+        },
+        "runeStrokes": [],
+        "versions": [
+          {
+            "version": 1,
+            "savedAt": 1795715131120,
+            "label": "Edición Original",
+            "powerLevel": 78,
+            "damage": 85,
+            "radius": 14,
+            "primaryColor": "#0d0a12",
+            "secondaryColor": "#3b0764",
+            "note": "Manifestación inicial"
+          },
+          {
+            "version": 2,
+            "savedAt": 1795715131132,
+            "label": "Refinamiento v2",
+            "powerLevel": 86,
+            "damage": 98,
+            "radius": 14,
+            "primaryColor": "#0d0a12",
+            "secondaryColor": "#3b0764",
+            "note": "refinamiento arcano aplicado (\"Hazlo más grande y añade rebotes eléctricos\")"
+          }
+        ],
+        "createdBy": "Archimago",
+        "createdAt": 1795715131120
+      }
+    }
+  ]
+}
